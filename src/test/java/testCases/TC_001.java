@@ -38,6 +38,7 @@ public class TC_001 extends BaseClass {
 			Assert.assertTrue(s.isCartItemExist(productTitle));
 			logger.info("***** Verified cart item *****");
 			logger.info("***** Ended TC_001 *****");
+			logger.info("***** Ended TC_001 *****");
 			
 		}
 		catch (AssertionError e) {
